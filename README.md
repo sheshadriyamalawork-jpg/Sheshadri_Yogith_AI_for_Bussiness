@@ -1,5 +1,4 @@
-# Sheshadri_Yogith_AI_for_Bussiness
-# Applied AI Solutions for Business and Technology<br>
+# Sheshadri_Yogith_Applied AI Solutions for Business and Technology<br>
 *Sheshadri Yogith Yamala*<br>
 Ph.D. Student, Technology & Artificial Intelligence – Southwest Baptist University<br>
 <br>
